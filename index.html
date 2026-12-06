@@ -1,135 +1,231 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>María Laura Chocobar | Administración de Consorcios</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>María Laura Chocobar | Administración de Consorcios</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- Estilos CSS -->
-    <link rel="stylesheet" href="css/estilos.css">  
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    
-    <header>
-        <div class="Logo container">
-            <img src="img/logo.jpg" alt="MLC María Laura Chocobar" class="logo-img">
-            <div class="brand-title">
-                María Laura Chocobar
-                <span>RPA Matrícula 20529</span>
-            </div>
-        </div>
-        
-        <nav>
-            <a href="#sobre-mi">Propuesta</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#cotizador">Presupuesto</a>
-        </nav>   
-    </header>
 
-    <section class="hero">
-        <div class="hero-logo-card">
-            <img src="img/logo.jpg" alt="MLC Administración de Consorcios" class="hero-logo-img">
-        </div>
-        
-        <h1>Gestión Profesional e Integral de Consorcios</h1>
-        <p class="tagline">Trato directo, transparencia contable y mantenimiento activo para la tranquilidad de su edificio</p> 
+  <header>
+    <div class="logo-container">
+      <img src="img/logo.jpg" alt="MLC María Laura Chocobar" class="logo-img">
+      <div class="brand-title">
+        María Laura Chocobar
+        <span>RPA Matrícula 20529</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#sobre-mi">Propuesta</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#cotizador">Presupuesto</a>
+    </nav>
+  </header>
 
-        <div class="badges">
-            <span class="badge">✓ RPA Matrícula 20529</span>
-            <span class="badge">✓ Rendición de Cuentas Clara</span>
-            <span class="badge">✓ Atención Personalizada</span>
-        </div>
-
-        <a href="#cotizador" class="btn-main">Solicitar Presupuesto Online</a>
-    </section>
-
-    <main class="container">
-        
-        <section id="sobre-mi">
-            <div class="section-title">
-                <h2>¿Por qué elegir nuestra administración?</h2>
-                <p>Servicio profesional respaldado por matriculación oficial y atención dedicada</p>
-            </div>
-        </section>
-
-        <section id="servicios">
-            <div class="grid-benefits">
-                <div class="card">
-                    <h3>Atención Directa y Personalizada</h3>
-                    <p>Comunicación fluida con el consejo y los propietarios. Respuestas rápidas ante imprevistos y necesidades diarias.</p>
-                </div>
-                <div class="card">
-                    <h3>Liquidación Transparente</h3>
-                    <p>Expensas detalladas, comprobantes digitalizados a disposición y estricto control de gastos y proveedores.</p>
-                </div>
-                <div class="card">
-                    <h3>Mantenimiento Preventivo</h3>
-                    <p>Visitas frecuentes al inmueble y coordinación con profesionales matriculados para conservar el valor del edificio.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Formulario de Relevamiento / Cotización -->
-<section id="cotizador">
-  <div class="cotizador-card">
-    <div class="section-title" style="margin-bottom: 20px;">
-      <h2>Solicitá un Presupuesto para tu Edificio</h2>
-      <p>Completá las características del consorcio para enviarnos la consulta por WhatsApp</p>
+  <section class="hero">
+    <div class="hero-logo-card">
+      <img src="img/logo.jpg" alt="MLC Administración de Consorcios" class="hero-logo-img">
     </div>
 
-    <form id="form-cotizar">
-      <div class="form-group">
-        <label for="unidades">Cantidad de Unidades Funcionales (Deptos / Locales)</label>
-        <input type="number" id="unidades" min="1" placeholder="Ej: 24" required>
+    <h1>Gestión Profesional e Integral de Consorcios</h1>
+    <p class="tagline">Trato directo, transparencia contable y mantenimiento activo para la tranquilidad de su edificio.</p>
+
+    <div class="badges">
+      <span class="badge">✓ RPA Matrícula 20529</span>
+      <span class="badge">✓ Rendición de Cuentas Clara</span>
+      <span class="badge">✓ Atención Personalizada</span>
+    </div>
+
+    <a href="#cotizador" class="btn-main">Solicitar Presupuesto Online</a>
+  </section>
+
+  <div class="container">
+
+    <section id="sobre-mi">
+      <div class="section-title">
+        <h2>¿Por qué elegir nuestra administración?</h2>
+        <p>Servicio profesional respaldado por matriculación oficial y atención dedicada</p>
       </div>
 
-      <div class="form-group">
-        <label for="cocheras">Cantidad de Cocheras</label>
-        <input type="number" id="cocheras" min="0" placeholder="Ej: 10" value="0">
+      <div class="grid-benefits" id="servicios">
+        <div class="card">
+          <h3>Atención Directa y Personalizada</h3>
+          <p>Comunicación fluida con el consejo y los propietarios. Respuestas rápidas ante imprevistos y necesidades diarias.</p>
+        </div>
+        <div class="card">
+          <h3>Liquidación Transparente</h3>
+          <p>Expensas detalladas, comprobantes digitalizados a disposición y estricto control de gastos y proveedores.</p>
+        </div>
+        <div class="card">
+          <h3>Mantenimiento Preventivo</h3>
+          <p>Visitas frecuentes al inmueble y coordinación con profesionales matriculados para conservar el valor del edificio.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="form-group">
-        <label for="ascensores">Cantidad de Ascensores</label>
-        <input type="number" id="ascensores" min="0" placeholder="Ej: 2" value="0">
+    <!-- Cotizador Avanzado por Secciones -->
+    <section id="cotizador">
+      <div class="cotizador-card cotizador-avanzado">
+        <div class="section-title" style="margin-bottom: 24px;">
+          <h2>Pauta Estimativa de Honorarios</h2>
+          <p>Completá los datos del edificio para obtener una estimación orientativa</p>
+        </div>
+
+        <form id="form-cotizar">
+          <!-- Bloque 1: Características Básicas -->
+          <div class="bloque-banner">Características Básicas del Edificio</div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="zona">1. Zona del edificio</label>
+              <select id="zona">
+                <option value="bajos-ingresos">Zona de bajos ingresos (Ej: La Boca)</option>
+                <option value="ingresos-medios" selected>Zona de ingresos medios (Ej: Balvanera, Caballito)</option>
+                <option value="altos-ingresos">Zona de altos ingresos (Ej: Recoleta, Palermo)</option>
+                <option value="muy-altos-ingresos">Zona de muy altos ingresos (Ej: Puerto Madero)</option>
+                <option value="country">Country o Barrio Cerrado</option>
+              </select>
+              <small class="help-text">Referencia orientativa según poder adquisitivo de la zona.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="ubicacion">2. Ubicación Geográfica</label>
+              <input type="text" id="ubicacion" value="Ciudad de Buenos Aires" readonly>
+              <small class="help-text">Atención exclusiva en Ciudad Autónoma de Buenos Aires (CABA).</small>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label>3. Servicios Básicos</label>
+              <div class="checkbox-group">
+                <label class="check-item"><input type="checkbox" name="servicios" value="ninguno"> Ningún Servicio Básico</label>
+                <label class="check-item"><input type="checkbox" name="servicios" value="portero-electrico"> Portero Eléctrico</label>
+                <label class="check-item"><input type="checkbox" name="servicios" value="ascensor"> Ascensor</label>
+                <label class="check-item"><input type="checkbox" name="servicios" value="calefaccion"> Calefacción Central</label>
+                <label class="check-item"><input type="checkbox" name="servicios" value="agua-caliente"> Agua Caliente Central</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>4. Amenities y Espacios</label>
+              <div class="checkbox-group">
+                <label class="check-item"><input type="checkbox" name="amenities" value="ninguno"> No tiene Amenities</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="pileta"> Pileta de Natación</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="gimnasio"> Gimnasio</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="seguridad"> Seguridad 24 hs</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="sum"> SUM (Salón de Usos Múltiples)</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="laundry"> Laundry / Lavarropas Común</label>
+                <label class="check-item"><input type="checkbox" name="amenities" value="cocheras"> Cocheras</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="unidades">5. Cantidad de Unidades Funcionales</label>
+              <input type="number" id="unidades" min="1" max="500" placeholder="Ej: 18" required>
+            </div>
+
+            <div class="form-group">
+              <label for="empleados">6. Cantidad de Empleados Fijos</label>
+              <select id="empleados">
+                <option value="0" selected>Ninguno</option>
+                <option value="1">1 empleado</option>
+                <option value="2">2 empleados</option>
+                <option value="3">3 o más empleados</option>
+              </select>
+              <small class="help-text">Incluye encargados/ayudantes permanentes (no suplentes).</small>
+            </div>
+          </div>
+
+          <!-- Bloque 2: Estado del Edificio -->
+          <div class="bloque-banner">Estado del Edificio</div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="antiguedad">7. Antigüedad / Año de Construcción</label>
+              <select id="antiguedad">
+                <option value="moderno" selected>Posterior a 1990 / Moderno</option>
+                <option value="intermedio">Entre 1960 y 1990</option>
+                <option value="antiguo">Entre 1930 y 1960</option>
+                <option value="muy-antiguo">Antes de 1930</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="morosidad">8. Porcentaje de Morosos en el Edificio</label>
+              <select id="morosidad">
+                <option value="ninguno" selected>No hay morosos / Bajo (&lt; 10%)</option>
+                <option value="medio">Moderado (10% a 25%)</option>
+                <option value="alto">Alto (Más del 25%)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="juicios-expensas">9. ¿Existen Juicios por Expensas?</label>
+              <select id="juicios-expensas">
+                <option value="no" selected>No</option>
+                <option value="si">Sí</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="juicios-contra">10. ¿Hay Juicios contra el Consorcio o Deudas?</label>
+              <select id="juicios-contra">
+                <option value="no" selected>No</option>
+                <option value="si">Sí (Juicios, cargas sociales o reparaciones &gt; 10%)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Bloque 3: Particularidades de la Administración -->
+          <div class="bloque-banner">Particularidades de la Administración</div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="asambleas">11. Frecuencia de Asambleas / Reuniones</label>
+              <select id="asambleas">
+                <option value="ordinaria" selected>Anual ordinaria (estándar)</option>
+                <option value="frecuente">Trimestral / Reuniones frecuentes con consejo</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="gestion-extra">12. Gestión de Obras o Cobranzas Especiales</label>
+              <select id="gestion-extra">
+                <option value="normal" selected>Gestión administrativa habitual</option>
+                <option value="obras">Obras extraordinarias / Trámites especiales</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-main" style="width: 100%; margin-top: 10px;">Calcular Pauta Estimativa</button>
+        </form>
+
+        <div id="resultado-cotizacion" class="resultado-box">
+          <span style="font-size:0.9rem; color: var(--text-muted);">Pauta estimativa de honorarios mensuales:</span>
+          <strong id="monto-final">$0</strong>
+          <small class="help-text" style="display:block; margin-bottom:10px;">Valor de referencia orientativo sujeto a visita e inspección del consorcio.</small>
+          <button type="button" id="btn-envio-ws" class="btn-whatsapp">💬 Enviar consulta a María Laura por WhatsApp</button>
+        </div>
       </div>
+    </section>
 
-      <div class="form-group">
-        <label for="categoria">Categoría del edificio</label>
-        <select id="categoria">
-          <option value="Estándar / Sencillo">Estándar / Sencillo</option>
-          <option value="Con Encargado / Portería">Con Encargado / Portería</option>
-          <option value="Con Amenities (Pileta, SUM, Seguridad)">Con Amenities (Pileta, SUM, Seguridad)</option>
-        </select>
-      </div>
-
-      <div class="form-group">
-        <label for="antiguedad">Antigüedad del inmueble</label>
-        <select id="antiguedad">
-          <option value="A estrenar (0 a 2 años)">A estrenar (0 a 2 años)</option>
-          <option value="Hasta 15 años">Hasta 15 años</option>
-          <option value="Más de 15 años">Más de 15 años</option>
-        </select>
-      </div>
-
-      <button type="submit" class="btn-whatsapp" style="width: 100%; margin-top: 15px;">
-        💬 Enviar consulta a María Laura por WhatsApp
-      </button>
-    </form>
   </div>
-</section>
 
-    </main>
+  <footer>
+    <p>© 2026 - María Laura Chocobar | Administración de Consorcios (RPA Matrícula 20529)</p>
+  </footer>
 
-    <footer>
-        <p>© 2026 - María Laura Chocobar | Administración de Consorcios (RPA Matrícula 20529)</p>
-    </footer>
-
-    <!-- Script interactivo en archivo independiente -->
-    <script src="js/app.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
